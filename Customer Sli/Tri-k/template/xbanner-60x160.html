@@ -1,60 +1,73 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><title>X-Banner Tri-K Laundry 60x160 cm</title><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Lobster&display=swap" rel="stylesheet">
-<style>
-/* 1px = 1mm, ukuran cetak 600 x 1600 mm */
-:root{--m:#750116;--m2:#4d000f;--r:#c0263a;--cream:#fff6f2;--pink:#ffe3e8;--gold:#f4c95d}
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>X-Banner Tri-K Laundry 60x160 cm</title><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Lobster&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<style>/* 1px = 1mm, ukuran cetak 600 x 1600 mm */
+:root{--rb:#9c1239;--rb2:#7a0d2c;--p1:#ffe6ee;--p2:#ffc9d9;--p3:#ff9fbd;--hot:#e8457a;--gold:#e0b25a;--gold2:#f6d58e}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Poppins,sans-serif;overflow:hidden;position:relative;background:radial-gradient(circle at 30% 30%,#fff 0,var(--cream) 45%,var(--pink) 100%)}
-.bub{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 30%,#fff 0 18%,rgba(255,255,255,.35) 20%,rgba(192,38,58,.10) 70%,rgba(192,38,58,.22) 100%);border:2px solid rgba(192,38,58,.25);z-index:0}
+body{font-family:Poppins,sans-serif;overflow:hidden;position:relative;color:var(--rb);
+ background:radial-gradient(circle at 25% 30%,#fff5f8 0,var(--p1) 35%,var(--p2) 75%,var(--p3) 120%)}
+.bub{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 30%,#fff 0 16%,rgba(255,255,255,.55) 18%,rgba(255,255,255,.15) 65%,rgba(255,255,255,.5) 100%);border:2px solid rgba(255,255,255,.9);z-index:0}
 .ph{outline:var(--o) dashed var(--gold);outline-offset:var(--oo);border-radius:6px}
-.row{display:flex;align-items:center;background:#fff;color:var(--m);border-radius:999px;box-shadow:0 var(--sh) 0 rgba(0,0,0,.18)}
-.row i{flex:none;border-radius:50%;background:var(--m);display:flex;align-items:center;justify-content:center}
-.row i svg{fill:#fff}
-.row span{flex:1;font-weight:700}
-.row b{font-weight:900;color:var(--r);white-space:nowrap}
-.row small{font-weight:600;color:var(--m);opacity:.7;margin-left:4px}
-.row.hot{background:var(--gold)}
-.row.hot i{background:var(--r)}
+.logo{position:absolute;display:flex;align-items:center;justify-content:center;z-index:2}
+.logo::before{content:"";position:absolute;inset:0;background:#fff;border-radius:50%;border:var(--ring) solid var(--gold2);box-shadow:0 0 0 calc(var(--ring)*2) rgba(255,255,255,.6),0 0 0 calc(var(--ring)*4) rgba(255,255,255,.3)}
+.logo img{position:relative}
+.q{font-family:Lobster,cursive;color:var(--hot);line-height:1.05}
+h1{font-weight:900;line-height:1.02;color:var(--rb)}
+h1 em{font-style:normal;background:var(--rb);color:#fff;border-radius:.2em;padding:0 .22em;white-space:nowrap}
+.pills{display:flex}
+.pills div{background:#fff;color:var(--rb);border:var(--bw) solid var(--rb);border-radius:999px;font-weight:800;white-space:nowrap}
+.pills div:nth-child(2){background:var(--hot);border-color:var(--hot);color:#fff}
+.feats{display:flex}
+.f{display:flex;flex-direction:column;align-items:center;text-align:center}
+.fi{border-radius:50%;background:var(--rb);color:#fff;display:flex;align-items:center;justify-content:center;border:var(--bw) solid var(--gold2)}
+.fl{font-weight:700;line-height:1.1;white-space:nowrap}
+.card{background:#fff;overflow:hidden;box-shadow:0 var(--sh) 0 rgba(156,18,57,.18)}
+.ch{background:linear-gradient(90deg,var(--rb),var(--hot));color:#fff;display:flex;align-items:baseline;justify-content:space-between}
+.ct{font-family:Lobster,cursive}
+.cs{font-weight:600;opacity:.9}
+.row{display:flex;align-items:center;border-bottom:var(--bw) dashed var(--p2)}
+.row:last-child{border-bottom:0}
+.row span{flex:1;font-weight:700;white-space:nowrap}
+.row span .n{font-weight:500;opacity:.7}
+.row b{font-weight:900;color:var(--hot);white-space:nowrap}
+.row b small{font-weight:600;color:var(--rb);opacity:.7;margin-left:3px}
+.row.hot{background:var(--gold2)}
+.foot{position:absolute;left:0;bottom:0;background:var(--rb);color:#fff;z-index:3}
 .ci{display:flex;align-items:center}
-.ci .ic{flex:none;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center}
-.ci .ic svg{fill:var(--m2)}
-.ci .lbl{opacity:.75;text-transform:uppercase;letter-spacing:.15em;font-weight:600}
+.ci .ic{flex:none;border-radius:50%;background:var(--gold2);display:flex;align-items:center;justify-content:center}
+.ci .ic svg{fill:var(--rb2)}
+.ci .lbl{opacity:.8;text-transform:uppercase;letter-spacing:.15em;font-weight:600}
 .ci .val{font-weight:800;line-height:1.15}
+.gv{font-family:"Dancing Script",cursive;font-weight:700;color:#fff}
+.wm{position:absolute;z-index:3}
+
 @page{size:600mm 1600mm;margin:0}
 html,body{width:600px;height:1600px}
-body{--o:2px;--oo:3px;--sh:5px}
-.logo{position:absolute;left:50%;top:26px;transform:translateX(-50%);width:450px;height:450px;display:flex;align-items:center;justify-content:center;z-index:2}
-.logo::before{content:"";position:absolute;inset:0;background:#fff;border-radius:50%;box-shadow:0 0 0 12px rgba(117,1,22,.08),0 0 0 24px rgba(117,1,22,.05)}
-.logo img{position:relative;height:400px}
-.mid{position:absolute;left:40px;top:510px;width:520px;z-index:2;color:var(--m)}
-.mid .q{font-family:Lobster,cursive;font-size:58px;line-height:1;color:var(--r)}
-.mid h1{font-size:46px;font-weight:900;line-height:1.05;margin-top:6px}
-.mid h1 em{font-style:normal;background:var(--m);color:#fff;padding:2px 14px;border-radius:12px;display:inline-block;margin-top:8px}
-.wm{position:absolute;right:30px;top:520px;width:150px;z-index:3;transform:rotate(8deg);filter:drop-shadow(0 7px 0 rgba(117,1,22,.15))}
-.panel{position:absolute;left:0;top:750px;width:600px;height:850px;background:var(--m);border-top-left-radius:110px;border-top-right-radius:110px;padding:44px 34px 0;z-index:2}
-.panel h2{font-family:Lobster,cursive;font-weight:400;font-size:60px;color:var(--gold);text-align:center;line-height:1;margin-bottom:24px}
-.rows{display:flex;flex-direction:column;gap:14px}
-.row{height:66px;padding:0 24px 0 8px;font-size:24px}
-.row i{width:50px;height:50px;margin-right:14px}.row i svg{width:30px;height:30px}
-.row b{font-size:28px}.row small{font-size:17px}
-.foot{position:absolute;left:0;bottom:0;width:600px;height:330px;background:var(--m2);color:#fff;padding:34px 34px;display:flex;flex-direction:column;justify-content:center;gap:24px;z-index:3;border-top-left-radius:60px;border-top-right-radius:60px}
-.ci{gap:16px}.ci .ic{width:60px;height:60px}.ci .ic svg{width:34px;height:34px}
-.ci .lbl{font-size:15px}.ci .val{font-size:26px}
-.ci .val.big{font-size:34px}
+body{--o:2px;--oo:3px;--sh:5px;--bw:2px;--ring:7px}
+.logo{left:130px;top:24px;width:340px;height:340px} .logo img{height:300px}
+.mid{position:absolute;left:0;top:392px;width:600px;text-align:center;z-index:2}
+.tag{display:inline-block;background:var(--gold2);color:var(--rb2);font-weight:900;font-size:20px;letter-spacing:.2em;padding:4px 16px;border-radius:999px}
+.q{font-size:40px;margin-top:8px}
+h1{font-size:44px;margin-top:4px}
+.pills{gap:12px;margin-top:14px;justify-content:center} .pills div{font-size:22px;padding:5px 20px}
+.feats{gap:0;margin-top:20px;justify-content:space-around;padding:0 20px} .fi{width:66px;height:66px} .fi svg{width:36px;height:36px} .fl{font-size:16px;margin-top:6px}
+.prices{position:absolute;left:30px;top:730px;width:540px;display:flex;flex-direction:column;gap:18px;z-index:2}
+.card{border-radius:26px} .ch{padding:10px 22px 8px} .ct{font-size:36px} .cs{font-size:15px}
+.cb{padding:2px 16px 6px} .row{height:44px;font-size:21px;padding:0 6px} .row.hot{margin:4px -8px 2px;padding:0 14px;border-radius:14px}
+.row b{font-size:24px} .row b small{font-size:14px} .row span .n{font-size:14px}
+.foot{width:600px;height:290px;padding:24px 34px 20px;display:flex;flex-direction:column;justify-content:center;gap:16px;border-top:6px solid var(--gold2);border-radius:50px 50px 0 0}
+.ci{gap:16px} .ci .ic{width:54px;height:54px} .ci .ic svg{width:30px;height:30px} .ci .lbl{font-size:13px} .ci .val{font-size:20px} .ci .val.big{font-size:30px}
+.gv{font-size:30px;text-align:center}
 </style></head><body>
-<div class="bub" style="left:4%;top:8%;width:60px;height:60px"></div><div class="bub" style="left:12%;top:70%;width:30px;height:30px"></div><div class="bub" style="left:22%;top:30%;width:45px;height:45px"></div><div class="bub" style="left:38%;top:86%;width:26px;height:26px"></div><div class="bub" style="left:47%;top:12%;width:34px;height:34px"></div><div class="bub" style="left:55%;top:64%;width:22px;height:22px"></div><div class="bub" style="left:62%;top:92%;width:50px;height:50px"></div><div class="bub" style="left:70%;top:20%;width:28px;height:28px"></div><div class="bub" style="left:82%;top:78%;width:40px;height:40px"></div><div class="bub" style="left:93%;top:40%;width:24px;height:24px"></div><div class="bub" style="left:97%;top:88%;width:32px;height:32px"></div><div class="bub" style="left:30%;top:55%;width:18px;height:18px"></div><div class="bub" style="left:75%;top:50%;width:16px;height:16px"></div>
+<div class="bub" style="left:3%;top:10%;width:60px;height:60px"></div><div class="bub" style="left:14%;top:72%;width:30px;height:30px"></div><div class="bub" style="left:24%;top:28%;width:40px;height:40px"></div><div class="bub" style="left:36%;top:88%;width:22px;height:22px"></div><div class="bub" style="left:47%;top:10%;width:30px;height:30px"></div><div class="bub" style="left:55%;top:62%;width:20px;height:20px"></div><div class="bub" style="left:62%;top:94%;width:46px;height:46px"></div><div class="bub" style="left:71%;top:22%;width:24px;height:24px"></div><div class="bub" style="left:83%;top:80%;width:36px;height:36px"></div><div class="bub" style="left:93%;top:42%;width:22px;height:22px"></div><div class="bub" style="left:97%;top:90%;width:30px;height:30px"></div><div class="bub" style="left:30%;top:55%;width:16px;height:16px"></div><div class="bub" style="left:76%;top:52%;width:14px;height:14px"></div><div class="bub" style="left:8%;top:50%;width:18px;height:18px"></div><div class="bub" style="left:44%;top:40%;width:12px;height:12px"></div>
 <div class="logo"><img src="../logo-trik.svg" alt="Tri-K Laundry"></div>
-<div class="mid"><div class="q">Cucian numpuk?</div><h1>Serahkan ke<br><em>Tri-K Laundry!</em></h1></div>
-<svg class="wm" viewBox="0 0 200 240"><defs><clipPath id="dr"><circle cx="100" cy="148" r="56"/></clipPath></defs><rect x="8" y="8" width="184" height="224" rx="24" fill="#fff" stroke="#750116" stroke-width="8"/><line x1="8" y1="62" x2="192" y2="62" stroke="#750116" stroke-width="6"/><circle cx="36" cy="35" r="10" fill="#f4c95d" stroke="#750116" stroke-width="4"/><circle cx="66" cy="35" r="10" fill="#fff" stroke="#750116" stroke-width="4"/><rect x="110" y="27" width="62" height="16" rx="8" fill="#ffe3e8" stroke="#750116" stroke-width="4"/><circle cx="100" cy="148" r="64" fill="#fff" stroke="#750116" stroke-width="8"/><g clip-path="url(#dr)"><rect x="40" y="90" width="120" height="120" fill="#e6f6ff"/><path d="M40 150 q15 -14 30 0 t30 0 t30 0 t30 0 V210 H40Z" fill="#7cc8ef"/><path d="M70 120 l14 -8 q6 8 16 8 t16 -8 l14 8 -6 12 -8 -4 v30 h-32 v-30 l-8 4z" fill="#c0263a"/><circle cx="70" cy="175" r="6" fill="#fff" opacity=".8"/><circle cx="118" cy="185" r="9" fill="#fff" opacity=".7"/><circle cx="135" cy="165" r="4" fill="#fff" opacity=".9"/></g><path d="M62 112 a50 50 0 0 1 30 -22" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" opacity=".9"/></svg>
-<div class="panel"><h2>Daftar Harga</h2><div class="rows">
-<div class="row"><i><svg viewBox="0 0 24 24"><path d="M3 6h18v4H3zM3 11h18v4H3zM3 16h18v3H3z" opacity=".95"/></svg></i><span>Cuci Kering Lipat</span><b class="ph">Rp ....<small>/kg</small></b></div>
-<div class="row"><i><svg viewBox="0 0 24 24"><path d="M8 3 3 6l2 4 2-1v12h10V9l2 1 2-4-5-3c-.5 1.5-2 2.5-4 2.5S8.5 4.5 8 3z"/></svg></i><span>Cuci Setrika</span><b class="ph">Rp ....<small>/kg</small></b></div>
-<div class="row"><i><svg viewBox="0 0 24 24"><path d="M2 18h19v-2.5C21 11.4 18 9 14 9H9V7h7V5H8a1 1 0 0 0-1 1v3H6c-2.2 0-4 1.8-4 4v5z"/></svg></i><span>Setrika Saja</span><b class="ph">Rp ....<small>/kg</small></b></div>
-<div class="row"><i><svg viewBox="0 0 24 24"><path d="M3 5h7v5H3zM2 11h20v6H2zM3 17h2v3H3zm16 0h2v3h-2zM11 7h10v3H11z"/></svg></i><span>Bed Cover / Selimut</span><b class="ph">Rp ....<small>/pcs</small></b></div>
-<div class="row hot"><i><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></i><span>Layanan Kilat</span><b class="ph">Rp ....<small>/kg</small></b></div>
-</div></div>
-<div class="foot">
-  <div class="ci"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></div><div><div class="lbl">WhatsApp / Telp</div><div class="val big ph">08xx-xxxx-xxxx</div></div></div>
-  <div class="ci"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg></div><div><div class="lbl">Alamat</div><div class="val ph">Jl. ............................<br>....................................</div></div></div>
-  <div class="ci"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3Z"/></svg></div><div><div class="lbl">Jam Buka</div><div class="val ph">Setiap Hari · ..:.. – ..:.. WIB</div></div></div>
+<div class="mid">
+ <div class="tag">LAUNDRY HYBRID</div>
+ <div class="q">Mau cuci sendiri atau dicuciin?</div>
+ <h1>Semua bisa di <em>Tri-K!</em></h1>
+ <div class="pills"><div>Self Service</div><div>Full Service</div></div>
+ <div class="feats"><div class="f"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="2.5" width="17" height="19" rx="2.5"/><line x1="3.5" y1="7" x2="20.5" y2="7"/><circle cx="12" cy="14.2" r="4.3"/><circle cx="7" cy="4.8" r=".4"/></svg></div><div class="fl">Cuci Bersih</div></div><div class="f"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></div><div class="fl">Cepat &amp; Tepat</div></div><div class="f"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><div class="fl">Higienis</div></div><div class="f"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5.5a2 2 0 1 1 2 2v1.5l8.6 6.6c.7.5.3 1.4-.5 1.4H3.9c-.8 0-1.2-.9-.5-1.4L12 9"/></svg></div><div class="fl">Rapi &amp; Wangi</div></div></div>
 </div>
+<div class="prices"><div class="card"><div class="ch"><div class="ct">Self Service</div><div class="cs">Mesin maks 10 kg</div></div><div class="cb"><div class="row"><span>Cuci</span><b class="ph">Rp ....<small>/mesin</small></b></div><div class="row"><span>Pengering</span><b class="ph">Rp ....<small>/mesin</small></b></div><div class="row"><span>Deterjen &amp; Pewangi</span><b class="ph">Rp ....<small>/paket</small></b></div></div></div><div class="card"><div class="ch"><div class="ct">Full Service</div><div class="cs">Kami yang cuciin!</div></div><div class="cb"><div class="row"><span>Cuci Kering Lipat</span><b class="ph">Rp ....<small>/kg</small></b></div><div class="row"><span>Cuci Setrika</span><b class="ph">Rp ....<small>/kg</small></b></div><div class="row"><span>Setrika Saja</span><b class="ph">Rp ....<small>/kg</small></b></div><div class="row"><span>Bed Cover</span><b class="ph">Rp ....<small>/pcs</small></b></div><div class="row hot"><span>Layanan Kilat</span><b class="ph">Rp ....<small>/kg</small></b></div></div></div></div>
+<div class="foot"><div class="ci"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.600-.6-2.8-1.2-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></div><div><div class="lbl">WhatsApp / Telp</div><div class="val big ph">08xx-xxxx-xxxx</div></div></div>
+<div class="ci"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg></div><div><div class="lbl">Alamat</div><div class="val ph">Jl. ..............................................</div></div></div>
+<div class="ci"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3Z"/></svg></div><div><div class="lbl">Jam Buka</div><div class="val ph">Setiap Hari · ..:.. – ..:.. WIB</div></div></div><div class="gv">Good Vibes Only ♡</div></div>
 </body></html>
