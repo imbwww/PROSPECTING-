@@ -1,0 +1,41 @@
+{
+  "name": "Orbitly",
+  "tagline": [
+    "Build something",
+    "people remember."
+  ],
+  "url": "orbitly.example",
+  "logo": "logo.svg",
+  "logo_plate": null,
+  "colors": {
+    "dark": "#0F172A",
+    "accent": "#FF7A1A",
+    "accent2": "#FFB37A",
+    "text": "#FFFFFF",
+    "muted": "#CBD5E1",
+    "shadow": "#020617",
+    "ring": "#1E293B"
+  },
+  "fonts": {
+    "display": {
+      "path": "fonts/SpaceGrotesk-700.woff"
+    },
+    "display_light": {
+      "path": "fonts/SpaceGrotesk-500.woff"
+    },
+    "body": {
+      "path": "fonts/Inter-500.woff"
+    },
+    "body_bold": {
+      "path": "fonts/Inter-700.woff"
+    }
+  },
+  "uppercase_lettering": true,
+  "vendor": {
+    "name": "your print vendor",
+    "product": "Die-cut stickers",
+    "material": "Opaque (white) vinyl",
+    "dpi": 600,
+    "min_qty": 30
+  }
+}
