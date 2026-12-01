@@ -59,6 +59,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
 {pita(400, 728, "Cucian beres, wangi seharian")}
 </svg>'''
 
-open("maskot_hanger.svg", "w").write(svg)
-cairosvg.svg2png(bytestring=svg.encode(), write_to="maskot_hanger.png", output_width=1600)
-print("maskot_hanger.svg, maskot_hanger.png")
+if __name__ == "__main__":
+    open("maskot_hanger.svg", "w").write(svg)
+    cairosvg.svg2png(bytestring=svg.encode(), write_to="maskot_hanger.png", output_width=1600)
+    print("maskot_hanger.svg, maskot_hanger.png")
