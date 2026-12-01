@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" width="400" height="470">
+<!-- tali jemuran -->
+<path d="M20 120 Q200 150 380 120" fill="none" stroke="#0B6E99" stroke-width="6" stroke-linecap="round"/>
+<!-- tangan memegang handuk kecil -->
+<path d="M140 250 Q96 262 84 300" fill="none" stroke="#0B2545" stroke-width="16" stroke-linecap="round"/>
+<path d="M260 250 Q306 236 318 196" fill="none" stroke="#0B2545" stroke-width="16" stroke-linecap="round"/>
+<circle cx="318" cy="188" r="15" fill="#FFFFFF" stroke="#0B2545" stroke-width="8"/>
+<path d="M62 304 C62 290 106 290 106 304 L110 366 Q99 374 88 366 Q77 374 66 366 Q60 362 58 356 Z" fill="#FFFFFF" stroke="#0B2545" stroke-width="8" stroke-linejoin="round"/>
+<line x1="62" y1="340" x2="108" y2="340" stroke="#22C3E6" stroke-width="7"/>
+<line x1="62" y1="352" x2="108" y2="352" stroke="#22C3E6" stroke-width="4"/>
+<circle cx="84" cy="302" r="15" fill="#FFFFFF" stroke="#0B2545" stroke-width="8"/>
+<!-- dua bilah jepitan -->
+<path d="M196 112 L150 112 C138 112 132 120 132 132 L132 300 C132 330 150 360 168 384 L196 384 Z"
+      fill="#22C3E6" stroke="#0B2545" stroke-width="10" stroke-linejoin="round"/>
+<path d="M204 112 L250 112 C262 112 268 120 268 132 L268 300 C268 330 250 360 232 384 L204 384 Z"
+      fill="#22C3E6" stroke="#0B2545" stroke-width="10" stroke-linejoin="round"/>
+<path d="M150 130 L150 290" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+<!-- per besi -->
+<rect x="122" y="262" width="156" height="34" rx="17" fill="#FFFFFF" stroke="#0B2545" stroke-width="10"/>
+<line x1="152" y1="266" x2="146" y2="292" stroke="#0B6E99" stroke-width="6" stroke-linecap="round"/>
+<line x1="176" y1="266" x2="170" y2="292" stroke="#0B6E99" stroke-width="6" stroke-linecap="round"/>
+<line x1="200" y1="266" x2="194" y2="292" stroke="#0B6E99" stroke-width="6" stroke-linecap="round"/>
+<line x1="224" y1="266" x2="218" y2="292" stroke="#0B6E99" stroke-width="6" stroke-linecap="round"/>
+<line x1="248" y1="266" x2="242" y2="292" stroke="#0B6E99" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="166" cy="182" rx="9" ry="12" fill="#0B2545"/>
+<ellipse cx="234" cy="182" rx="9" ry="12" fill="#0B2545"/>
+<circle cx="169" cy="178" r="3" fill="#FFFFFF"/>
+<circle cx="237" cy="178" r="3" fill="#FFFFFF"/>
+<ellipse cx="152" cy="202" rx="9" ry="6" fill="#8EE3F5"/>
+<ellipse cx="248" cy="202" rx="9" ry="6" fill="#8EE3F5"/>
+<path d="M186 198 Q200 214 214 198" fill="none" stroke="#0B2545" stroke-width="6" stroke-linecap="round"/>
+<text x="200" y="440" text-anchor="middle" font-family="Outfit" font-weight="bold" font-size="54" fill="#0B2545">Al-Laundry</text></svg>
