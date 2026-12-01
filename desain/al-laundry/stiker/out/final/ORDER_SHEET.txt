@@ -1,0 +1,5 @@
+Order: Stiker die-cut | material: Vinyl putih (opaque) | min qty: 30 each
+Upload PNG_print/<file>.png per line. Use the cut-line files only if the printer's prepress asks for a cut path.
+
+01_AlLaundry_speech_bubble  |  4 x 3 in  |  PNG_print/01_AlLaundry_speech_bubble.png
+02_AlLaundry_emblem  |  3 x 3 in  |  PNG_print/02_AlLaundry_emblem.png
