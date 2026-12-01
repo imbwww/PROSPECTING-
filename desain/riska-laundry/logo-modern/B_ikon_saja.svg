@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#2B59FF"/><stop offset="1" stop-color="#19D3E6"/></linearGradient></defs><rect width="300" height="300" fill="#00000000"/><g transform="translate(25 14) scale(1.0)">
+  <rect x="0" y="0" width="250" height="272" rx="62" fill="url(#g)"/>
+  <circle cx="46" cy="44" r="11" fill="#FFFFFF"/>
+  <circle cx="80" cy="44" r="11" fill="#FFFFFF" opacity=".6"/>
+  <path d="M118 44 H204" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" opacity=".45"/>
+  <circle cx="125" cy="164" r="86" fill="#FFFFFF"/>
+  <circle cx="125" cy="164" r="68" fill="#0B1F4A"/>
+  <clipPath id="air"><circle cx="125" cy="164" r="68"/></clipPath>
+  <g clip-path="url(#air)">
+    <path d="M50 168 C78 146 102 148 126 166 C150 184 174 184 200 160 L200 240 L50 240 Z" fill="#19D3E6"/>
+    <path d="M50 196 C80 178 104 184 128 198 C152 212 176 210 200 192 L200 240 L50 240 Z" fill="#FFFFFF" opacity=".35"/>
+  </g>
+  <circle cx="104" cy="132" r="9" fill="#FFFFFF"/>
+  <circle cx="128" cy="118" r="5" fill="#FFFFFF"/>
+</g></svg>

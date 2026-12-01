@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#2B59FF"/><stop offset="1" stop-color="#19D3E6"/></linearGradient></defs><rect width="1000" height="520" fill="#FFFFFF"/>
+<text x="150" y="330" font-family="Bricolage Grotesque" font-weight="bold" font-size="280" fill="url(#g)" letter-spacing="-6">rıska</text>
+<circle cx="294.2" cy="142.4" r="19.0" fill="#FF5C5C"/>
+<circle cx="324.2" cy="96.4" r="12" fill="none" stroke="#FF5C5C" stroke-width="6"/>
+<circle cx="304.2" cy="62.4" r="7" fill="#FF5C5C"/>
+<path d="M160 412 C210 386 250 386 300 412 S390 438 440 412"
+      fill="none" stroke="#FF5C5C" stroke-width="12" stroke-linecap="round"/>
+<text x="822.4" y="440" text-anchor="end" font-family="Bricolage Grotesque" font-size="92" fill="#0B1F4A" letter-spacing="-1">laundry</text>
+</svg>
