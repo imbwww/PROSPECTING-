@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<circle cx="400" cy="372" r="316" fill="#FFFFFF" stroke="#0B2545" stroke-width="10"/>
+<circle cx="400" cy="372" r="300" fill="#22C3E6"/>
+<clipPath id="bdg"><circle cx="400" cy="372" r="300"/></clipPath>
+<path d="M400 372 L700.0 372.0 L697.4 411.2 Z M400 372 L689.8 449.6 L677.2 486.8 Z M400 372 L659.8 522.0 L638.0 554.6 Z M400 372 L612.1 584.1 L582.6 610.0 Z M400 372 L550.0 631.8 L514.8 649.2 Z M400 372 L477.6 661.8 L439.2 669.4 Z M400 372 L400.0 672.0 L360.8 669.4 Z M400 372 L322.4 661.8 L285.2 649.2 Z M400 372 L250.0 631.8 L217.4 610.0 Z M400 372 L187.9 584.1 L162.0 554.6 Z M400 372 L140.2 522.0 L122.8 486.8 Z M400 372 L110.2 449.6 L102.6 411.2 Z M400 372 L100.0 372.0 L102.6 332.8 Z M400 372 L110.2 294.4 L122.8 257.2 Z M400 372 L140.2 222.0 L162.0 189.4 Z M400 372 L187.9 159.9 L217.4 134.0 Z M400 372 L250.0 112.2 L285.2 94.8 Z M400 372 L322.4 82.2 L360.8 74.6 Z M400 372 L400.0 72.0 L439.2 74.6 Z M400 372 L477.6 82.2 L514.8 94.8 Z M400 372 L550.0 112.2 L582.6 134.0 Z M400 372 L612.1 159.9 L638.0 189.4 Z M400 372 L659.8 222.0 L677.2 257.2 Z M400 372 L689.8 294.4 L697.4 332.8 Z" fill="#7FDDF2" opacity=".45" clip-path="url(#bdg)"/>
+<circle cx="400" cy="372" r="300" fill="none" stroke="#0B2545" stroke-width="6"/>
+<path transform="translate(236 196) scale(1.0)" d="M0 -26 Q4 -4 26 0 Q4 4 0 26 Q-4 4 -26 0 Q-4 -4 0 -26 Z" fill="#FFC93C" stroke="#0B2545" stroke-width="5" stroke-linejoin="round"/>
+<path transform="translate(586 186) scale(0.75)" d="M0 -26 Q4 -4 26 0 Q4 4 0 26 Q-4 4 -26 0 Q-4 -4 0 -26 Z" fill="#FFC93C" stroke="#0B2545" stroke-width="5" stroke-linejoin="round"/>
+<path transform="translate(592 566) scale(0.6)" d="M0 -26 Q4 -4 26 0 Q4 4 0 26 Q-4 4 -26 0 Q-4 -4 0 -26 Z" fill="#FFC93C" stroke="#0B2545" stroke-width="5" stroke-linejoin="round"/>
+<path d="M164 456 Q100 440 106 334" fill="none" stroke="#0B2545" stroke-width="34" stroke-linecap="round"/><path d="M164 456 Q100 440 106 334" fill="none" stroke="#B9CADB" stroke-width="18" stroke-linecap="round"/><path d="M164 456 Q100 440 106 334" fill="none" stroke="#E4ECF4" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
+<path d="M636 456 Q700 440 694 334" fill="none" stroke="#0B2545" stroke-width="34" stroke-linecap="round"/><path d="M636 456 Q700 440 694 334" fill="none" stroke="#B9CADB" stroke-width="18" stroke-linecap="round"/><path d="M636 456 Q700 440 694 334" fill="none" stroke="#E4ECF4" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
+
+<!-- kait besi -->
+<path d="M400 228 L400 180 C400 122 466 118 470 162 C472 186 452 196 436 188" fill="none" stroke="#0B2545" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 228 L400 180 C400 122 466 118 470 162 C472 186 452 196 436 188" fill="none" stroke="#B9CADB" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M394 208 L394 180 C394 154 408 140 424 136" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+<!-- handuk tersampir di batang bawah: bagian belakang -->
+<path d="M338 470 L462 470 L466 572 L334 572 Z" fill="#E4ECF4" stroke="#0B2545" stroke-width="10" stroke-linejoin="round"/>
+<!-- rangka hanger plastik -->
+<path d="M150 470 L400 250 L650 470 Z" fill="none" stroke="#0B2545" stroke-width="62" stroke-linejoin="round"/>
+<path d="M150 470 L400 250 L650 470 Z" fill="none" stroke="#FFC93C" stroke-width="42" stroke-linejoin="round"/>
+<path d="M172 458 L400 256 L628 458" fill="none" stroke="#E89B12" stroke-width="10" stroke-linejoin="round" transform="translate(0 14)" opacity=".55"/>
+<path d="M186 448 L300 348" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity=".9"/>
+<path d="M206 470 L290 470" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity=".9"/>
+<!-- takik bahu (lekukan untuk tali baju) -->
+<circle cx="237" cy="393" r="9" fill="#0B2545"/>
+<circle cx="563" cy="393" r="9" fill="#0B2545"/>
+<!-- handuk: bagian depan -->
+<path d="M334 476 Q400 492 466 476 L472 598 Q455 610 438 598 Q419 610 400 598 Q381 610 362 598 Q345 610 328 598 Z"
+      fill="#FFFFFF" stroke="#0B2545" stroke-width="10" stroke-linejoin="round"/>
+<path d="M331 562 Q400 576 469 562" fill="none" stroke="#22C3E6" stroke-width="10"/>
+<path d="M330 580 Q400 594 470 580" fill="none" stroke="#22C3E6" stroke-width="5"/>
+<path d="M350 498 L348 548" stroke="#E4ECF4" stroke-width="8" stroke-linecap="round"/>
+<!-- pelat tengah tempat wajah -->
+<ellipse cx="400" cy="300" rx="98" ry="80" fill="#FFC93C" stroke="#0B2545" stroke-width="10"/>
+<path d="M316 328 A94 76 0 0 0 484 328" fill="none" stroke="#E89B12" stroke-width="12" opacity=".5"/>
+<path d="M330 262 A86 70 0 0 1 382 230" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+<g transform="translate(400 300) scale(.78) translate(-400 -300)"><g stroke-linecap="round">
+  <path d="M322 250 Q348 234 374 248" fill="none" stroke="#0B2545" stroke-width="9"/>
+  <path d="M426 248 Q452 234 478 250" fill="none" stroke="#0B2545" stroke-width="9"/>
+  <ellipse cx="350" cy="300" rx="27" ry="34" fill="#FFFFFF" stroke="#0B2545" stroke-width="7"/>
+  <ellipse cx="450" cy="300" rx="27" ry="34" fill="#FFFFFF" stroke="#0B2545" stroke-width="7"/>
+  <circle cx="358" cy="304" r="17" fill="#0B2545"/>
+  <circle cx="458" cy="304" r="17" fill="#0B2545"/>
+  <circle cx="364" cy="296" r="6.5" fill="#FFFFFF"/>
+  <circle cx="464" cy="296" r="6.5" fill="#FFFFFF"/>
+  <circle cx="353" cy="312" r="3" fill="#FFFFFF"/>
+  <circle cx="453" cy="312" r="3" fill="#FFFFFF"/>
+  <ellipse cx="308" cy="334" rx="16" ry="10" fill="#E8505B" opacity=".35"/>
+  <ellipse cx="492" cy="334" rx="16" ry="10" fill="#E8505B" opacity=".35"/>
+  <path d="M360 338 Q400 344 440 338 Q434 382 400 384 Q366 382 360 338 Z"
+        fill="#0B2545" stroke="#0B2545" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M382 374 Q400 360 418 374 Q400 386 382 374 Z" fill="#E8505B"/>
+  <path d="M370 342 H430 V350 Q400 354 370 350 Z" fill="#FFFFFF"/>
+</g></g>
+
+<g transform="translate(106 334) rotate(-6) scale(1 1)" stroke="#0B2545" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+  <rect x="-30" y="8" width="60" height="26" rx="11" fill="#FFFFFF"/>
+  <rect x="-36" y="-52" width="72" height="66" rx="24" fill="#FFFFFF"/>
+  <path d="M8 -36 H34 M8 -19 H36 M8 -2 H34" fill="none" stroke-width="6"/>
+  <rect x="-32" y="-104" width="30" height="66" rx="15" fill="#FFFFFF"/>
+  <path d="M-26 -44 Q-12 -36 -4 -46" fill="none" stroke-width="5"/>
+  <path d="M-27 -92 Q-22 -98 -14 -97" fill="none" stroke="#B9CADB" stroke-width="5"/>
+</g>
+<g transform="translate(694 334) rotate(6) scale(-1 1)" stroke="#0B2545" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+  <rect x="-30" y="8" width="60" height="26" rx="11" fill="#FFFFFF"/>
+  <rect x="-36" y="-52" width="72" height="66" rx="24" fill="#FFFFFF"/>
+  <path d="M8 -36 H34 M8 -19 H36 M8 -2 H34" fill="none" stroke-width="6"/>
+  <rect x="-32" y="-104" width="30" height="66" rx="15" fill="#FFFFFF"/>
+  <path d="M-26 -44 Q-12 -36 -4 -46" fill="none" stroke-width="5"/>
+  <path d="M-27 -92 Q-22 -98 -14 -97" fill="none" stroke="#B9CADB" stroke-width="5"/>
+</g>
+<text x="400" y="712" text-anchor="middle" font-family="Erica One" font-size="96" transform="translate(0 9)" fill="#0B2545" stroke="#0B2545" stroke-width="26" stroke-linejoin="round">AL-LAUNDRY</text>
+<text x="400" y="712" text-anchor="middle" font-family="Erica One" font-size="96" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="26" stroke-linejoin="round">AL-LAUNDRY</text>
+<text x="400" y="712" text-anchor="middle" font-family="Erica One" font-size="96" fill="#FFC93C" stroke="#0B2545" stroke-width="10" stroke-linejoin="round" paint-order="stroke">AL-LAUNDRY</text>
+<path d="M119.0 738 L171.0 738 L171.0 792 L119.0 792 L139.0 765.0 Z" fill="#0B6E99" stroke="#0B2545" stroke-width="7" stroke-linejoin="round"/>
+<path d="M681.0 738 L629.0 738 L629.0 792 L681.0 792 L661.0 765.0 Z" fill="#0B6E99" stroke="#0B2545" stroke-width="7" stroke-linejoin="round"/>
+<rect x="165.0" y="728" width="470" height="54" rx="6" fill="#22C3E6" stroke="#0B2545" stroke-width="7"/>
+<text x="400" y="765" text-anchor="middle" font-family="Outfit" font-weight="bold" font-size="30" fill="#0B2545">Cucian beres, wangi seharian</text>
+</svg>
