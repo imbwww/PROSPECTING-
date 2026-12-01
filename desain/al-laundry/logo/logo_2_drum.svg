@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 560" width="600" height="560"><rect width="600" height="560" fill="#FFFFFF"/>
+<clipPath id="kaca"><circle cx="300" cy="200" r="92"/></clipPath>
+<circle cx="300" cy="200" r="92" fill="#FFFFFF"/>
+<g clip-path="url(#kaca)">
+  <path d="M200 206 C236 168 268 172 300 200 C332 228 364 230 400 192 L400 300 L200 300 Z" fill="#22C3E6"/>
+  <path d="M200 236 C240 206 272 214 304 236 C336 258 366 256 400 230 L400 300 L200 300 Z" fill="#1677C9"/>
+</g>
+<circle cx="300" cy="200" r="104" fill="none" stroke="#1677C9" stroke-width="18"/>
+<path d="M176 262 A134 134 0 0 0 362 330" fill="none" stroke="#5DBB46" stroke-width="16" stroke-linecap="round"/>
+<path d="M424 148 A134 134 0 0 0 330 72" fill="none" stroke="#22C3E6" stroke-width="10" stroke-linecap="round"/>
+<circle cx="266" cy="160" r="13" fill="#22C3E6"/>
+<circle cx="296" cy="140" r="8" fill="#22C3E6"/>
+<circle cx="322" cy="162" r="5" fill="#22C3E6"/>
+<text x="300" y="430" text-anchor="middle" font-family="Outfit" font-weight="bold" font-size="78" fill="#0B2545" letter-spacing="-1">Al-Laundry</text><text x="300" y="476" text-anchor="middle" font-family="Outfit" font-size="27" fill="#1677C9">Cucian beres, wangi seharian</text></svg>
