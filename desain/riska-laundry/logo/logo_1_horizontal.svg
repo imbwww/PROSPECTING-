@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300"><rect width="720" height="300" fill="#FFFFFF"/><g transform="translate(-150 -10) scale(.8)">
+<rect x="214" y="100" width="34" height="214" rx="17" fill="#1677C9"/>
+<circle cx="306" cy="168" r="70" fill="#FFFFFF"/>
+<clipPath id="kaca"><circle cx="306" cy="168" r="52"/></clipPath>
+<g clip-path="url(#kaca)">
+  <path d="M250 170 C272 150 292 152 310 168 C328 184 348 184 362 164 L362 230 L250 230 Z" fill="#22C3E6"/>
+  <path d="M250 190 C274 174 294 180 312 194 C330 208 348 206 362 190 L362 230 L250 230 Z" fill="#0B6E99"/>
+  <circle cx="286" cy="146" r="8" fill="#FFFFFF"/>
+  <circle cx="306" cy="134" r="5" fill="#FFFFFF"/>
+</g>
+<circle cx="306" cy="168" r="60" fill="none" stroke="#1677C9" stroke-width="22"/>
+<path d="M300 236 C320 262 346 290 384 312" fill="none" stroke="#F7931E" stroke-width="30" stroke-linecap="round"/>
+<circle cx="402" cy="276" r="9" fill="#F7931E"/>
+<circle cx="414" cy="250" r="6" fill="#F7931E"/>
+</g><text x="250" y="176" font-family="Outfit" font-weight="bold" font-size="104" fill="#0B2545" letter-spacing="-1">Riska</text><text x="254" y="222" font-family="Outfit" font-weight="bold" font-size="34" fill="#F7931E" letter-spacing="10">LAUNDRY</text><text x="254" y="262" font-family="Outfit" font-size="26" fill="#1677C9">Cuci bersih, wangi, rapi</text></svg>
