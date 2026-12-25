@@ -230,7 +230,7 @@
   const shiftLabel = (sh) => `${sh.nama} ${sh.masuk}–${sh.pulang}`;
   const lintasHari = (j) => toMin(j.pulang) <= toMin(j.masuk);
   // Jadwal yang dipakai sebuah catatan: disalin saat absen masuk, supaya mengubah shift tidak mengubah riwayat.
-  const jadwalOf = (r) => r.jadwal || shiftById(r.shift);
+  const jadwalOf = (r) => r.jadwal || (r.shift ? shiftById(r.shift) : shiftOtomatis(r.masuk || '08:00'));
   function lemburMenit(r) {
     if (!r || !r.pulang) return 0;
     const j = jadwalOf(r);
@@ -241,13 +241,17 @@
   }
   const fmtPulang = (r) => r.pulang ? r.pulang + (r.pulangBesok ? ' <span class="muted">(+1 hari)</span>' : '') : '–';
   const kemarin = () => { const d = new Date(); d.setDate(d.getDate() - 1); return ymd(d); };
-  // Shift kemarin yang belum absen pulang dan masih wajar ditutup sekarang (lintas hari, atau < 16 jam sejak masuk).
+  // Masuk kemarin (mis. sore) dan belum absen pulang: paginya tetap bisa absen pulang.
   function shiftTerbuka(id) {
     const r = db.absen[kemarin()]?.[id];
-    if (!r || !r.masuk || r.pulang) return null;
-    const lama = 1440 - toMin(r.masuk) + toMin(hm(new Date()));
-    return (lintasHari(jadwalOf(r)) || lama <= 16 * 60) ? r : null;
+    return (r && r.masuk && !r.pulang) ? r : null;
   }
+  // Shift "Otomatis": pilih shift yang jam masuknya paling dekat dengan jam absen masuk.
+  function shiftOtomatis(jam) {
+    const m = toMin(jam), jarak = (sh) => { const d = Math.abs(toMin(sh.masuk) - m); return Math.min(d, 1440 - d); };
+    return db.setting.shifts.reduce((a, b) => jarak(b) < jarak(a) ? b : a);
+  }
+  const shiftAnggota = (a) => (!a?.shift || a.shift === 'auto') ? null : shiftById(a.shift);
   const fmtDur = (m) => !m ? '–' : (Math.floor(m / 60) ? Math.floor(m / 60) + 'j ' : '') + (m % 60 ? (m % 60) + 'm' : '').trim();
   // Saldo hanya menjumlahkan lembur di periode berjalan (tgl 26 s/d 25), jadi otomatis 0 lagi setiap tgl 26.
   function saldoLembur(id, p) {
@@ -296,8 +300,8 @@
       return;
     }
     $('#absenBody').innerHTML = list.map(a => {
-      const sh = shiftById(a.shift);
-      const info = `<div class="muted" style="font-size:.8rem">${esc(a.id)}${a.grup ? ' · ' + esc(a.grup) : ''} · Shift ${esc(shiftLabel(sh))}</div>`;
+      const sh = shiftAnggota(a);
+      const info = `<div class="muted" style="font-size:.8rem">${esc(a.id)}${a.grup ? ' · ' + esc(a.grup) : ''} · Shift ${sh ? esc(shiftLabel(sh)) : 'otomatis'}</div>`;
       const ob = !rec[a.id]?.masuk && !rec[a.id]?.status ? shiftTerbuka(a.id) : null;
       if (ob) {   // masuk kemarin, belum pulang: tampilkan shift kemarin agar bisa absen pulang
         return `<tr>
@@ -339,7 +343,7 @@
     const tgl = b.dataset.tgl || today(); const rec = dayRec(tgl);
     const r = rec[id] ||= {};
     if (b.dataset.act === 'masuk') {
-      const a = db.anggota.find(x => x.id === id); const sh = shiftById(a?.shift);
+      const a = db.anggota.find(x => x.id === id); const sh = shiftAnggota(a) || shiftOtomatis(hm(now));
       r.masuk = hm(now); r.shift = sh.id; r.jadwal = { nama: sh.nama, masuk: sh.masuk, pulang: sh.pulang };
       r.status = toMin(r.masuk) > toMin(sh.masuk) ? 'telat' : 'hadir';
       toast(`Absen masuk ${r.masuk} tercatat (shift ${sh.nama})`);
@@ -366,11 +370,11 @@
   // ---------- Anggota ----------
   function renderAnggota() {
     $('#countAnggota').textContent = db.anggota.length;
-    const opsi = (sel) => db.setting.shifts.map(sh => `<option value="${esc(sh.id)}" ${sh.id === sel ? 'selected' : ''}>${esc(shiftLabel(sh))}</option>`).join('');
-    const curIn = $('#inShift').value; $('#inShift').innerHTML = opsi(curIn || db.setting.shifts[0].id);
+    const opsi = (sel) => `<option value="auto" ${sel === 'auto' ? 'selected' : ''}>Otomatis (sesuai jam masuk)</option>` + db.setting.shifts.map(sh => `<option value="${esc(sh.id)}" ${sh.id === sel ? 'selected' : ''}>${esc(shiftLabel(sh))}</option>`).join('');
+    const curIn = $('#inShift').value; $('#inShift').innerHTML = opsi(curIn || 'auto');
     $('#anggotaBody').innerHTML = db.anggota.map(a => `<tr>
       <td class="num">${esc(a.id)}</td><td>${esc(a.nama)}</td><td>${esc(a.grup || '–')}</td>
-      <td><select data-shift="${esc(a.id)}" style="padding:5px 6px;font-size:.85rem">${opsi(shiftById(a.shift).id)}</select></td>
+      <td><select data-shift="${esc(a.id)}" style="padding:5px 6px;font-size:.85rem">${opsi(shiftAnggota(a)?.id || 'auto')}</select></td>
       <td><button class="btn small danger" data-hapus="${esc(a.id)}">Hapus</button></td></tr>`).join('')
       || `<tr><td colspan="5" class="empty">Belum ada anggota.</td></tr>`;
   }
@@ -386,7 +390,7 @@
   $('#anggotaBody').addEventListener('change', (e) => {
     const id = e.target.dataset.shift; if (!id) return;
     const a = db.anggota.find(x => x.id === id); a.shift = e.target.value;
-    save(); render(); toast(`Shift ${a.nama}: ${shiftLabel(shiftById(a.shift))}`);
+    save(); render(); toast(`Shift ${a.nama}: ${shiftAnggota(a) ? shiftLabel(shiftAnggota(a)) : 'otomatis'}`);
   });
   $('#anggotaBody').addEventListener('click', (e) => {
     const id = e.target.dataset.hapus; if (!id) return;
@@ -479,9 +483,9 @@
   });
   $('#shiftBody').addEventListener('click', (e) => {
     const id = e.target.dataset.hapusShift; if (!id) return;
-    if (!confirm('Hapus shift ini? Anggota di shift ini pindah ke shift pertama.')) return;
+    if (!confirm('Hapus shift ini? Anggota di shift ini pindah ke shift otomatis.')) return;
     bacaShift(); db.setting.shifts = db.setting.shifts.filter(x => x.id !== id);
-    db.anggota.forEach(a => { if (a.shift === id) a.shift = db.setting.shifts[0].id; });
+    db.anggota.forEach(a => { if (a.shift === id) a.shift = 'auto'; });
     save(); render();
   });
   $('#btnSimpanSet').addEventListener('click', () => { bacaShift(); save(); render(); toast('Shift disimpan'); });
