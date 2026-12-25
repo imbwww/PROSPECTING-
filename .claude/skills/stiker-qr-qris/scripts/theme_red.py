@@ -100,7 +100,7 @@ def qr_card(c, x, y, size, payload, pad):
     qr(c, payload, x + pad, y + pad, size - 2*pad)
 
 # ---------------- stickers ----------------
-def wash_sticker(c, num):
+def wash_sticker(c, num, payload=None):
     w, h = WW, WH
     c.saveState(); frame(c, w, h)
     c.setFillColor(WHITE); c.rect(-BLEED, -BLEED, w + 2*BLEED, h + 2*BLEED, stroke=0, fill=1)
@@ -113,32 +113,33 @@ def wash_sticker(c, num):
     machine_tag(c, w - 11, h - hh/2 + 2, "WASH", num)
     scan_row(c, 16, h - hh - 16, w - 32)
     card = 128; cx0 = (w - card)/2; cy0 = h - hh - 34 - card
-    qr_card(c, cx0, cy0, card, PAY[f"WASH-{num}"], 7.5)
+    qr_card(c, cx0, cy0, card, payload or PAY[f"WASH-{num}"], 7.5)
     sw, sh = 136, 56
     price_slot(c, (w - sw)/2, 9, sw, sh)
     c.restoreState()
     cut_line(c, w, h)
 
-def dry_sticker(c, num):
-    w, h = DW, DH
-    colx = 198
+def dry_sticker(c, num, payload=None, w=DW, h=DH):
+    """Landscape dryer sticker. Default 343x250 pt; also scales to other sizes (e.g. 414x292)."""
+    k = h / DH
+    colx = w - (DW - 198)
     c.saveState(); frame(c, w, h)
     c.setFillColor(WHITE); c.rect(-BLEED, -BLEED, w + 2*BLEED, h + 2*BLEED, stroke=0, fill=1)
-    hh = 48
+    hh = 48 * k
     wave_header(c, 0, colx, h - hh, amp=4)
-    bottom_wave(c, 0, colx, 22)
+    bottom_wave(c, 0, colx, 22 * k)
     # right column: solid red with dark divider
     c.setFillColor(RED); c.rect(colx, -BLEED, w - colx + BLEED, h + 2*BLEED, stroke=0, fill=1)
     c.setFillColor(DARK); c.rect(colx - 2.5, -BLEED, 2.5, h + 2*BLEED, stroke=0, fill=1)
-    sw, sh, gap = 130, 55.5, 3.0
+    sw, sh, gap = 130, min(58.0, (h - 19 - 9) / 4), 3.0 + (h - DH) / 8
     top = h - (h - 4*sh - 3*gap)/2
     for i in range(4):
         price_slot(c, colx + (w - colx - sw)/2, top - (i+1)*sh - i*gap, sw, sh)
-    logo(c, 9, h - hh + 6, 36)
-    machine_tag(c, colx - 9, h - hh/2 + 2, "DRY", num, h=21)
+    logo(c, 9 * k, h - hh + 6 * k, 36 * k)
+    machine_tag(c, colx - 9, h - hh/2 + 2, "DRY", num, h=21 * k)
     scan_row(c, 14, h - hh - 17, colx - 28)
-    card = 154; cx0 = (colx - card)/2; cy0 = 15
-    qr_card(c, cx0, cy0, card, PAY[f"DRY-{num}"], 9)
+    card = min(154 * k, h - hh - 34 - 15); cx0 = (colx - card)/2; cy0 = 15
+    qr_card(c, cx0, cy0, card, payload or PAY[f"DRY-{num}"], 9 * k)
     c.restoreState()
     cut_line(c, w, h)
 
@@ -147,12 +148,14 @@ def clock(c, cx, cy, r, color, bg):
     c.saveState(); c.setStrokeColor(color); c.setLineWidth(r*0.22); c.setLineCap(1)
     c.line(cx, cy, cx, cy + r*0.5); c.line(cx, cy, cx + r*0.38, cy - r*0.1); c.restoreState()
 
-def price_label(c, kind, w, h):
-    # WASH: red band / DRY: dark-red band / EXTRA DRY: white band with red text
+_DEF = object()
+def price_label(c, kind, w, h, price=None, mins=_DEF):
+    """WASH: red band / DRY: dark-red band / EXTRA DRY: white band with red text.
+    price/mins default to the Dasana values; pass what the source label says (mins=None for none)."""
     band = {"WASH": RED, "DRY": DARK, "EXTRA DRY": WHITE}[kind]
     tcol = RED2 if kind == "EXTRA DRY" else WHITE
-    price = "Rp 5.000" if kind == "EXTRA DRY" else "Rp 10.000"
-    mins = {"WASH": None, "DRY": "45 Min", "EXTRA DRY": "15 Min"}[kind]
+    price = price or ("Rp 5.000" if kind == "EXTRA DRY" else "Rp 10.000")
+    if mins is _DEF: mins = {"WASH": None, "DRY": "45 Min", "EXTRA DRY": "15 Min"}[kind]
     c.saveState()
     p = c.beginPath(); p.roundRect(0, 0, w, h, 7); c.clipPath(p, stroke=0, fill=0)
     c.setFillColor(RED); c.rect(-3, -3, w + 6, h + 6, stroke=0, fill=1)

@@ -37,7 +37,8 @@ JOB    = Color(0.24, 0.25, 0.58)             # job label colour from original
 NOTE   = Color(0.60, 0.50, 0.25)
 
 QRIS = json.load(open(os.path.join(ASSETS, "qris.json")))
-QRS = json.load(open(os.path.join(WORK, "qrs.json")))
+_QF = os.path.join(WORK, "qrs.json")
+QRS = json.load(open(_QF)) if os.path.exists(_QF) else []
 
 # map QR payloads to machine names (verified by merchant name suffix in the QRIS payload)
 def merchant(t):
@@ -56,7 +57,6 @@ for q in QRS:
     idx = int(mm.group(1)) if mm else 0
     name = f"WASH-{idx+1}" if idx < 10 else f"DRY-{idx-9}"
     PAY[name] = q["text"]
-assert len(PAY) == 20, f"expected 20 machine QRs, got {sorted(PAY)}"
 
 # ---------- primitives ----------
 def rrect(c, x, y, w, h, r, fill=None, stroke=None, lw=0.75, dash=None):
@@ -356,6 +356,7 @@ def job_text(c, s, x, y, size, rot):
     c.setFillColor(JOB); c.setFont("Black", size); c.drawString(0, 0, s); c.restoreState()
 
 def build():
+    assert len(PAY) == 20, f"fixed Dasana layout expects 20 machine QRs, got {sorted(PAY)}; use build_any.py"
     L1, L2 = (OUTLET.split(" ", 1) + [""])[:2]
     c = canvas.Canvas(OUT, pagesize=(PW, PH))
     c.setTitle("Stiker QR " + OUTLET.title())
