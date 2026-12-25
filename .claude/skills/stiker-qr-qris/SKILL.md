@@ -39,7 +39,7 @@ When the user only wants **to see an example first**, send `preview.jpg` only, a
 - **Header to body:** separated by a dark-red wave, like the partition. The body is red.
 - **Machine label:** red pill + white disc with the number ("WASH ①", "DRY ⑩"), top right.
 - **QR:** black on a white card, with a dark-red shadow.
-  - The QRIS logo and "Scan • Bayar • Mesin Jalan" go in white above the card.
+  - The QRIS logo (15 pt tall, enlarged at user request) and "Scan • Bayar • Mesin Jalan" go in white above the card.
   - **Keep about 5 mm between that text and the white card.** The user asked that they not touch.
 - **QR size (after revision):**
   - WASH: card 128 pt (≈4.5 cm), QR ≈4 cm.

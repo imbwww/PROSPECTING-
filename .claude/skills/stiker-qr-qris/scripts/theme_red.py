@@ -83,7 +83,7 @@ def machine_tag(c, xr, yc, kind, num, h=24):
     text(c, ns, dcx, yc - nfs*0.36, "Black", nfs, RED2, anchor="c")
 
 def scan_row(c, x, y, w, color=WHITE):
-    qris_logo(c, x, y - 1.5, 11.5, color=color)
+    qris_logo(c, x, y - 4.5, 15, color=color)
     text(c, "Scan  •  Bayar  •  Mesin Jalan", x + w, y + 1, "Bold", 7.4, color, anchor="r")
 
 def price_slot(c, x, y, w, h):
@@ -112,7 +112,7 @@ def wash_sticker(c, num):
     logo(c, 11, h - hh + 6, 39)
     machine_tag(c, w - 11, h - hh/2 + 2, "WASH", num)
     scan_row(c, 16, h - hh - 16, w - 32)
-    card = 128; cx0 = (w - card)/2; cy0 = h - hh - 32 - card
+    card = 128; cx0 = (w - card)/2; cy0 = h - hh - 34 - card
     qr_card(c, cx0, cy0, card, PAY[f"WASH-{num}"], 7.5)
     sw, sh = 136, 56
     price_slot(c, (w - sw)/2, 9, sw, sh)
